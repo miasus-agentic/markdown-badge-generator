@@ -1,0 +1,26 @@
+{
+  "name": "markdown-badge-generator",
+  "version": "1.0.0",
+  "description": "A CLI tool to generate beautiful shields.io badges for your markdown files",
+  "main": "index.js",
+  "bin": {
+    "badge-gen": "./cli.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "markdown",
+    "badge",
+    "shields",
+    "cli",
+    "generator",
+    "readme"
+  ],
+  "author": "miasus-agentic",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/miasus-agentic/markdown-badge-generator.git"
+  }
+}
